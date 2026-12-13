@@ -103,20 +103,20 @@ function ProjectVisualPreview({
                   type="button"
                   onClick={goPrev}
                   aria-label={`Previous ${project.title} screenshot`}
-                  className="absolute top-1/2 left-2.5 z-10 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-black/75 text-white backdrop-blur-xs transition-colors hover:border-violet-400/70 hover:bg-violet-600/85"
+                  className="absolute top-1/2 left-1.5 z-10 inline-flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-black/75 text-white backdrop-blur-xs transition-colors hover:border-violet-400/70 hover:bg-violet-600/85 sm:left-2.5 sm:h-9 sm:w-9"
                 >
-                  <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                  <ChevronLeft className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
                 </button>
                 <button
                   type="button"
                   onClick={goNext}
                   aria-label={`Next ${project.title} screenshot`}
-                  className="absolute top-1/2 right-2.5 z-10 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-black/75 text-white backdrop-blur-xs transition-colors hover:border-violet-400/70 hover:bg-violet-600/85"
+                  className="absolute top-1/2 right-1.5 z-10 inline-flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-black/75 text-white backdrop-blur-xs transition-colors hover:border-violet-400/70 hover:bg-violet-600/85 sm:right-2.5 sm:h-9 sm:w-9"
                 >
-                  <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  <ChevronRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
                 </button>
 
-                <span className="pointer-events-none absolute right-2.5 bottom-2.5 z-10 rounded-md border border-white/15 bg-black/80 px-2 py-0.5 font-mono text-[11px] text-zinc-200 backdrop-blur-xs">
+                <span className="pointer-events-none absolute right-2 bottom-2 z-10 rounded-md border border-white/15 bg-black/80 px-2 py-0.5 font-mono text-[10px] text-zinc-200 backdrop-blur-xs sm:right-2.5 sm:bottom-2.5 sm:text-[11px]">
                   {activeIndex + 1} / {screens.length}
                 </span>
               </>
@@ -308,7 +308,7 @@ function ProjectCard({ project, index }: { project: ProjectItem; index: number }
             onOpenLightbox={() => setLightboxOpen(true)}
           />
 
-          <div className="flex flex-col justify-between p-6 sm:p-8">
+          <div className="flex flex-col justify-between p-5 sm:p-8">
             <div className="space-y-4">
               <div className="space-y-3">
                 <span className="inline-flex items-center gap-1.5 rounded-lg border border-violet-500/35 bg-violet-500/10 px-2.5 py-1 font-mono text-xs font-medium text-violet-300">

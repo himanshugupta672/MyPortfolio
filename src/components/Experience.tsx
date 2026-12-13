@@ -14,7 +14,7 @@ function ExperienceCard({ item, index }: { item: ExperienceItem; index: number }
         {item.companyMonogram}
       </div>
 
-      <SpotlightCard delay={index * 0.08} className="surface-card top-accent-line rounded-2xl p-6 sm:p-8">
+      <SpotlightCard delay={index * 0.08} className="surface-card top-accent-line rounded-2xl p-5 sm:p-8">
         <div className="flex flex-col justify-between gap-4 border-b border-white/10 pb-5 sm:flex-row sm:items-start">
           <div>
             <h3 className="text-xl font-bold tracking-tight text-white sm:text-2xl">

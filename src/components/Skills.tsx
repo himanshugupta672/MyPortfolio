@@ -5,7 +5,7 @@ import { SpotlightCard } from './MotionPrimitives';
 
 function SkillPill({ label }: { label: string }) {
   return (
-    <li className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.02] px-3.5 py-2 text-xs font-medium text-zinc-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-400/55 hover:bg-white/[0.05] hover:text-white sm:text-sm">
+    <li className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.02] px-3 py-1.5 text-xs font-medium text-zinc-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-400/55 hover:bg-white/[0.05] hover:text-white sm:px-3.5 sm:py-2 sm:text-sm">
       <TechIcon name={label} />
       <span>{label}</span>
     </li>
@@ -20,13 +20,13 @@ function SkillCategoryCard({ group, index }: { group: SkillGroup; index: number 
   return (
     <SpotlightCard
       delay={Math.min(index * 0.06, 0.24)}
-      className="surface-card top-accent-line rounded-2xl border-violet-500/30 p-6 sm:p-7"
+      className="surface-card top-accent-line rounded-2xl border-violet-500/30 p-5 sm:p-7"
     >
-      <h3 className="mb-6 text-center text-xl font-semibold tracking-tight text-zinc-200 sm:text-2xl">
+      <h3 className="mb-5 text-center text-xl font-semibold tracking-tight text-zinc-200 sm:mb-6 sm:text-2xl">
         {group.title}
       </h3>
 
-      <ul className="flex flex-wrap items-center justify-center gap-3">
+      <ul className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
         {allSkills.map((skill) => (
           <SkillPill key={skill} label={skill} />
         ))}

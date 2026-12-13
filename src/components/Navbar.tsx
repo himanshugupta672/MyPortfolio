@@ -108,14 +108,14 @@ export function Navbar() {
           </span>
         </a>
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
             return (
               <li key={item.id}>
                 <a
                   href={`#${item.id}`}
-                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-medium transition-colors lg:px-3 ${
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-medium transition-colors xl:px-3 ${
                     isActive
                       ? 'bg-white/10 text-white'
                       : 'text-zinc-400 hover:bg-white/5 hover:text-white'
@@ -145,7 +145,7 @@ export function Navbar() {
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-nav-drawer"
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-[#121218] text-zinc-300 transition-colors hover:border-violet-500/40 hover:text-white md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-[#121218] text-zinc-300 transition-colors hover:border-violet-500/40 hover:text-white lg:hidden"
           >
             {mobileMenuOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />
@@ -164,7 +164,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-white/10 bg-[#09090C]/95 backdrop-blur-md md:hidden"
+            className="overflow-hidden border-t border-white/10 bg-[#09090C]/95 backdrop-blur-md lg:hidden"
           >
             <div className="mx-auto max-w-6xl space-y-4 px-4 py-5 sm:px-6">
               <ul className="space-y-1">

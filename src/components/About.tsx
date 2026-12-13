@@ -93,9 +93,9 @@ export function About() {
                 {ABOUT_DATA.details.map((item) => (
                   <div
                     key={item.label}
-                    className="flex items-center justify-between gap-4 py-3 text-sm"
+                    className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-3 text-xs sm:text-sm"
                   >
-                    <dt className="font-mono text-xs uppercase tracking-wider text-zinc-500">
+                    <dt className="font-mono text-[11px] uppercase tracking-wider text-zinc-500 sm:text-xs">
                       {item.label}
                     </dt>
                     <dd className="text-right font-medium text-zinc-200">{item.value}</dd>

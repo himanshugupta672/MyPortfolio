@@ -161,7 +161,7 @@ export function Contact() {
               </p>
 
               <div className="mt-8 space-y-4">
-                <div className="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#121218] p-4">
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#121218] p-4">
                   <div className="flex min-w-0 items-center gap-3.5">
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-violet-500/30 bg-violet-500/10">
                       <Mail className="h-4 w-4 text-violet-300" aria-hidden="true" />
@@ -170,7 +170,7 @@ export function Contact() {
                       <p className="font-mono text-[11px] text-zinc-500 uppercase">Email</p>
                       <a
                         href={`mailto:${CONTACT_DATA.email}`}
-                        className="block truncate text-sm font-medium text-zinc-100 transition-colors hover:text-violet-300"
+                        className="block break-all text-xs font-medium text-zinc-100 transition-colors hover:text-violet-300 sm:text-sm"
                       >
                         {CONTACT_DATA.email}
                       </a>
@@ -213,7 +213,7 @@ export function Contact() {
               <p className="mb-3 font-mono text-xs tracking-wider text-zinc-500 uppercase">
                 Connect Online
               </p>
-              <div className="flex flex-wrap items-center gap-3">
+              <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
                 {connectLinks.map((link) => (
                   <a
                     key={link.id}
@@ -221,7 +221,7 @@ export function Contact() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={link.label}
-                    className="inline-flex h-11 items-center gap-2 rounded-xl border border-white/10 bg-[#121218] px-4 text-sm font-medium text-zinc-300 transition-colors hover:border-violet-500/50 hover:bg-[#181820] hover:text-white"
+                    className="inline-flex h-10 items-center gap-2 rounded-xl border border-white/10 bg-[#121218] px-3.5 text-xs font-medium text-zinc-300 transition-colors hover:border-violet-500/50 hover:bg-[#181820] hover:text-white sm:h-11 sm:px-4 sm:text-sm"
                   >
                     <SocialIcon id={link.id} className="h-4 w-4 text-violet-300" />
                     <span>{link.label}</span>
@@ -283,7 +283,7 @@ export function Contact() {
                     value={values.name}
                     onChange={(e) => setValues((prev) => ({ ...prev, name: e.target.value }))}
                     placeholder="Recruiter / Hiring Manager"
-                    className="h-11 w-full rounded-lg border border-white/10 bg-[#09090C] px-3.5 text-sm text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none"
+                    className="h-11 w-full rounded-lg border border-white/10 bg-[#09090C] px-3.5 text-base text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none sm:text-sm"
                   />
                 </div>
 
@@ -302,7 +302,7 @@ export function Contact() {
                     value={values.email}
                     onChange={(e) => setValues((prev) => ({ ...prev, email: e.target.value }))}
                     placeholder="name@company.com"
-                    className="h-11 w-full rounded-lg border border-white/10 bg-[#09090C] px-3.5 text-sm text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none"
+                    className="h-11 w-full rounded-lg border border-white/10 bg-[#09090C] px-3.5 text-base text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none sm:text-sm"
                   />
                 </div>
               </div>
@@ -322,7 +322,7 @@ export function Contact() {
                   value={values.subject}
                   onChange={(e) => setValues((prev) => ({ ...prev, subject: e.target.value }))}
                   placeholder=".NET Backend / Full Stack Role Inquiry"
-                  className="h-11 w-full rounded-lg border border-white/10 bg-[#09090C] px-3.5 text-sm text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none"
+                  className="h-11 w-full rounded-lg border border-white/10 bg-[#09090C] px-3.5 text-base text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none sm:text-sm"
                 />
               </div>
 
@@ -341,7 +341,7 @@ export function Contact() {
                   value={values.message}
                   onChange={(e) => setValues((prev) => ({ ...prev, message: e.target.value }))}
                   placeholder="Share details about the role, project, or opportunity..."
-                  className="w-full resize-y rounded-lg border border-white/10 bg-[#09090C] p-3.5 text-sm text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none"
+                  className="w-full resize-y rounded-lg border border-white/10 bg-[#09090C] p-3.5 text-base text-white placeholder-zinc-600 transition-colors focus:border-violet-500 focus:outline-none sm:text-sm"
                 />
               </div>
 

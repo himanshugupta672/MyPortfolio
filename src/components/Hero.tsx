@@ -51,7 +51,7 @@ export function Hero() {
           initial="hidden"
           animate="visible"
           custom={0.04}
-          className="text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-[4rem] lg:leading-[1.1]"
+          className="text-3xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-[4rem] lg:leading-[1.1]"
         >
           <span className="bg-gradient-to-r from-[#8B5CF6] via-[#D946EF] to-[#F43F5E] bg-clip-text text-transparent">
             Hi, I&apos;m {PROFILE.name}
@@ -63,7 +63,7 @@ export function Hero() {
           initial="hidden"
           animate="visible"
           custom={0.12}
-          className="mt-2.5 text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-[3.25rem] lg:leading-[1.12]"
+          className="mt-2.5 text-2xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-[3.25rem] lg:leading-[1.12]"
         >
           {PROFILE.role}
         </motion.h1>
@@ -108,7 +108,7 @@ export function Hero() {
           initial="hidden"
           animate="visible"
           custom={0.36}
-          className="mt-7 flex flex-wrap items-center justify-center gap-3"
+          className="mt-7 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
         >
           {SOCIAL_LINKS.map((link) => (
             <a
@@ -117,7 +117,7 @@ export function Hero() {
               target={link.external ? '_blank' : undefined}
               rel={link.external ? 'noopener noreferrer' : undefined}
               aria-label={link.label}
-              className="inline-flex h-9 items-center gap-2 rounded-lg border border-white/10 bg-[#121218]/90 px-3 text-xs font-medium text-zinc-300 transition-colors hover:border-violet-500/45 hover:bg-[#181820] hover:text-white sm:text-sm"
+              className="inline-flex h-10 items-center gap-2 rounded-lg border border-white/10 bg-[#121218]/90 px-3 text-xs font-medium text-zinc-300 transition-colors hover:border-violet-500/45 hover:bg-[#181820] hover:text-white sm:text-sm"
             >
               <SocialIcon id={link.id} className="h-4 w-4 text-zinc-400" />
               <span>{link.label}</span>
